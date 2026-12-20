@@ -2,7 +2,7 @@ module github.com/hm-edu/login_exporter
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/chromedp/chromedp v0.24.1
